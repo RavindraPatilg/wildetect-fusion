@@ -4,7 +4,7 @@ Proof-of-concept fusion of registry, citizen, photo, news and weather data
 about moose and deer, shown on a dynamic GIS map with full provenance.
 
 ## Webapp Available -
-
+https://wildetect-fusion.streamlit.app/
 
 ## Files (each independent - edit one, break nothing)
 - `config.py`    - ALL settings: stretches, species, API addresses, cache TTLs
