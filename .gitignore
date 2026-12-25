@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+cache/
+photos/
+.streamlit/secrets.toml
+.frost_key
+cache_frost_stations.json
+cache_social.json
+cache_gdelt*.json
