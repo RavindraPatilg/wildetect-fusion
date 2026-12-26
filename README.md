@@ -3,6 +3,12 @@
 Proof-of-concept fusion of registry, citizen, photo, news and weather data
 about moose and deer, shown on a dynamic GIS map with full provenance.
 
+## Architecture
+
+![WILDETECT Task 3.4 architecture](architecture_diagram.png)
+
+*Solid arrows: live verified data flow. Dotted arrows: partner components integrated when ready. One fetcher per source, one common data table, deterministic pipeline throughout.*
+
 ## Webapp Available -
 https://wildetect-fusion.streamlit.app/
 
