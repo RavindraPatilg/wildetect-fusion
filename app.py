@@ -471,8 +471,7 @@ if not photo_rows.empty:
             "media_url": st.column_config.ImageColumn("Photo"),
             "detail_url": st.column_config.LinkColumn("Open"),
         },
-        width="stretch", hide_index=True,
-        height=min(520, 90 * len(photo_df) + 38))
+        width="stretch", hide_index=True)
 
 # ---------------------------------------------------------------- export ----
 st.subheader("Model-ready export")
