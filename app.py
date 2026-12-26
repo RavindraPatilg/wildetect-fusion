@@ -471,7 +471,7 @@ if not photo_rows.empty:
             "media_url": st.column_config.ImageColumn("Photo"),
             "detail_url": st.column_config.LinkColumn("Open"),
         },
-        width="stretch", hide_index=True)
+        width="stretch", hide_index=True, height="content")
 
 # ---------------------------------------------------------------- export ----
 st.subheader("Model-ready export")
