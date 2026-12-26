@@ -53,4 +53,4 @@ https://wildetect-fusion.streamlit.app/
 
 ## The work presented here is part of the WILDETECT project, funded by the Research Council of Norway, project number 344408.
 
-## Acknowledgments: we thank our project partners, the Norwegian Institute for Nature Research (NINA), SINTEF, the Norwegian Public Road Administration (NPRA), and IMSA Knowledge Company.
+## Acknowledgments: We thank our project partners, the Norwegian Institute for Nature Research (NINA), SINTEF, the Norwegian Public Road Administration (NPRA), and IMSA Knowledge Company.
