@@ -43,4 +43,4 @@ https://wildetect-fusion.streamlit.app/
 - Every row, from every source, has the same fields (core.FIELDS).
 - Quality flags are honest: official > community-verified > unverified.
 - Heat overlay uses exact-GPS points only (precision flag).
-- The drone layer is reserved for Momin's outputs (add a fetcher later).
+- The drone layer is reserved for further outputs (add a fetcher later).
