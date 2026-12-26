@@ -44,3 +44,7 @@ https://wildetect-fusion.streamlit.app/
 - Quality flags are honest: official > community-verified > unverified.
 - Heat overlay uses exact-GPS points only (precision flag).
 - The drone layer is reserved for further outputs (add a fetcher later).
+
+## The work presented here is part of the WILDETECT project, funded by the Research Council of Norway, project number 344408.
+
+## Acknowledgments: we thank our project partners, the Norwegian Institute for Nature Research (NINA), SINTEF, the Norwegian Public Road Administration (NPRA), and IMSA Knowledge Company.
