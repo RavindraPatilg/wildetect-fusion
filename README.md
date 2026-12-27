@@ -9,8 +9,11 @@ about moose and deer, shown on a dynamic GIS map with full provenance.
 
 *Solid arrows: live verified data flow. Dotted arrows: partner components integrated when ready. One fetcher per source, one common data table, deterministic pipeline throughout.*
 
-## Webapp Available -
+## Webapp Available 
 https://wildetect-fusion.streamlit.app/
+
+## Github Link -
+https://github.com/RavindraPatilg/wildetect-fusion
 
 ## Files (each independent - edit one, break nothing)
 - `config.py`    - ALL settings: stretches, species, API addresses, cache TTLs
